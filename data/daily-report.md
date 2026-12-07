@@ -1,17 +1,13 @@
 # 广东公考事业编每日监控报告
 
-- 核验时间：2026-12-07T15:56:25+08:00（Asia/Shanghai）
+- 核验时间：2026-12-08T07:47:10+08:00（Asia/Shanghai）
 - 自动检查：成功 41，失败 11，人工入口 3
 - A 级来源成功率：15/16
-- 本次新增：6
+- 本次新增：2
 
 ## 新发现
-- [国家外汇管理局直属事业单位2027年度应届生公开招聘公告（第一批）](https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261204_602217.html) — 全国/广东 / 事业编 / 2026-12-07
-- [国家移民管理局直属事业单位2027年度公开招聘公告](https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261204_602243.html) — 全国/广东 / 事业编 / 2026-12-07
-- [广东食品药品职业学院2026年公开招聘博士研究生公告](https://hrss.gd.gov.cn/zwgk/sydwzp/zpgg/content/post_4990272.html) — 广东省 / 待核实 / 2026-01-27
-- [广东省2027年考试录用公务员笔试考生身份核验报到温馨提示](https://rsks.gd.gov.cn/zwgk/gzdt/content/post_4988859.html) — 广东省 / 公务员 / 2026-12-03
-- [广东省2027年考试录用公务员笔试考...](https://rsks.gd.gov.cn/wsbs/gwyks/2026/2027gdsk/content/post_4990194.html) — 广东省 / 公务员 / 2026-12-05
-- [广州开发区财政局 广州市黄埔区财政局2026年公开招聘政府初级雇员考试综合成绩及体检名单公告](http://www.hp.gov.cn/xwzx/tzgg/zpgg/content/post_11139844.html) — 广州市黄埔区 / 编外 / 2026-12-07
+- [中山职业技术学院2026年公开招聘事业单位人员拟聘用人员名单公示（第三批）](http://hrss.zs.gov.cn/xxgk/rsxx/sydwgkzp/content/post_2668807.html) — 中山市 / 事业编 / 2026-12-07
+- [中山职业技术学院2024年第三期公开招聘事业单位人员拟聘用人员名单公示（第五批）](http://hrss.zs.gov.cn/xxgk/rsxx/sydwgkzp/content/post_2668809.html) — 中山市 / 事业编 / 2026-12-07
 
 ## 失败来源
 - 中央机关及其直属机构2026年度考试录用公务员专题：HTTP Error 404: Not Found
