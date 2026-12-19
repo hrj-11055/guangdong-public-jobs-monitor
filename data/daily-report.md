@@ -1,8 +1,8 @@
 # 广东公考事业编每日监控报告
 
-- 核验时间：2026-12-19T12:59:45+08:00（Asia/Shanghai）
-- 自动检查：成功 35，失败 17，人工入口 3
-- A 级来源成功率：10/16
+- 核验时间：2026-12-19T23:27:02+08:00（Asia/Shanghai）
+- 自动检查：成功 38，失败 14，人工入口 3
+- A 级来源成功率：13/16
 - 本次新增：0
 
 ## 新发现
@@ -11,9 +11,6 @@
 
 ## 失败来源
 - 中央机关及其直属机构2026年度考试录用公务员专题：HTTP Error 404: Not Found
-- 广东组织工作网通知公告：<urlopen error [Errno 111] Connection refused>
-- 广东组织工作网公务员录用：<urlopen error [Errno 111] Connection refused>
-- 广东组织工作网事业单位人事管理：<urlopen error [Errno 111] Connection refused>
 - 广东省人社厅事业单位招聘公告：<urlopen error [Errno 101] Network is unreachable>
 - 广东人事考试网：<urlopen error [Errno 101] Network is unreachable>
 - 广东人才网：<urlopen error timed out>
