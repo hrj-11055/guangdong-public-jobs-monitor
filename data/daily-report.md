@@ -1,7 +1,7 @@
 # 广东公考事业编每日监控报告
 
-- 核验时间：2026-12-19T23:27:02+08:00（Asia/Shanghai）
-- 自动检查：成功 38，失败 14，人工入口 3
+- 核验时间：2026-12-20T12:50:45+08:00（Asia/Shanghai）
+- 自动检查：成功 37，失败 15，人工入口 3
 - A 级来源成功率：13/16
 - 本次新增：0
 
@@ -15,12 +15,13 @@
 - 广东人事考试网：<urlopen error [Errno 101] Network is unreachable>
 - 广东人才网：<urlopen error timed out>
 - 广东省国资委：<urlopen error [Errno 101] Network is unreachable>
-- 深圳市人社局公职人员招考：<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>
+- 深圳市人社局公职人员招考：<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:1011)>
 - 佛山市人社局机关事业单位招录：<urlopen error [Errno 101] Network is unreachable>
 - 韶关市人社局事业单位人事：<urlopen error [Errno -5] No address associated with hostname>
 - 惠州市人社局通知公告：<urlopen error [Errno 104] Connection reset by peer>
 - 东莞市人社局公开招聘：<urlopen error [Errno -3] Temporary failure in name resolution>
 - 阳江市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
+- 湛江市人社局通知公告：<urlopen error [Errno 104] Connection reset by peer>
 - 肇庆市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
 - 潮州市人社局通知公告：<urlopen error [Errno 101] Network is unreachable>
 - 揭阳市人社局通知公告：<urlopen error [Errno 101] Network is unreachable>
