@@ -1,19 +1,18 @@
 # 广东公考事业编每日监控报告
 
-- 核验时间：2026-12-22T14:37:05+08:00（Asia/Shanghai）
-- 自动检查：成功 39，失败 13，人工入口 3
+- 核验时间：2026-12-23T01:30:48+08:00（Asia/Shanghai）
+- 自动检查：成功 37，失败 15，人工入口 3
 - A 级来源成功率：13/16
-- 本次新增：8
+- 本次新增：7
 
 ## 新发现
-- [公益性岗位拟聘用人员公示](https://www.haizhu.gov.cn/hzdt/tzgg/zpxx/content/post_11164130.html) — 广州市海珠区 / 待核实 / 2026-12-22
-- [广州市荔湾区龙津街道公益性岗位拟聘用人员公示](https://www.lw.gov.cn/ywdt/lwzp/content/post_11164710.html) — 广州市荔湾区 / 待核实 / 2026-12-22
-- [广州市白云区人民政府新市街道办事处2026年社区专职工作人员公开招聘入围面试名单及面试安排公告](https://www.by.gov.cn/zwgk/zdlyxxgkzl/jycyxxgkzl/zpxx/qnzpxx/content/post_11164485.html) — 广州市白云区 / 编外 / 2026-12-22
-- [石门街关于2026年公开招聘社区专职人员总成绩排名及进入体检环节名单公示](https://www.by.gov.cn/zwgk/zdlyxxgkzl/jycyxxgkzl/zpxx/qnzpxx/content/post_11164463.html) — 广州市白云区 / 编外 / 2026-12-22
-- [关于萝岗街道治安联防队员招聘考试总成绩及进入体检名单的公告](http://www.hp.gov.cn/xwzx/tzgg/zpgg/content/post_11164117.html) — 广州市黄埔区 / 待核实 / 2026-12-22
-- [广州开发区交通管理总站拟聘人员公示](http://www.hp.gov.cn/xwzx/tzgg/zpgg/content/post_11163670.html) — 广州市黄埔区 / 待核实 / 2026-12-22
-- [广州市黄埔区科学技术局拟聘人员公示](http://www.hp.gov.cn/xwzx/tzgg/zpgg/content/post_11163649.html) — 广州市黄埔区 / 待核实 / 2026-12-22
-- [2026年广州市南沙区事业单位引进急需专业人才拟聘人员公示（第二批）](http://www.gzns.gov.cn/zwgk/zdlyxxgk/jycy/zpxx/content/post_11164157.html) — 广州市南沙区 / 事业编 / 2026-12-22
+- [松洲街关于2026年公开招聘社区专职工作人员总成绩排名及入围体检名单的公示](https://www.by.gov.cn/zwgk/zdlyxxgkzl/jycyxxgkzl/zpxx/qnzpxx/content/post_11165747.html) — 广州市白云区 / 编外 / 2026-12-22
+- [钟落潭镇2026年公开招聘社区专职工作人员总成绩及进入体检环节人员名单公示](https://www.by.gov.cn/zwgk/zdlyxxgkzl/jycyxxgkzl/zpxx/qnzpxx/content/post_11165641.html) — 广州市白云区 / 编外 / 2026-12-22
+- [金沙街2026年社区专职工作人员公开招聘总成绩及进入体检环节名单公示](https://www.by.gov.cn/zwgk/zdlyxxgkzl/jycyxxgkzl/zpxx/qnzpxx/content/post_11165405.html) — 广州市白云区 / 编外 / 2026-12-22
+- [龙归街关于2026年公开招聘社区专职工作人员总成绩及进入体检环节人员名单的公示](https://www.by.gov.cn/zwgk/zdlyxxgkzl/jycyxxgkzl/zpxx/qnzpxx/content/post_11165322.html) — 广州市白云区 / 编外 / 2026-12-22
+- [广州市白云区人民政府大源街道办事处2026年公开招聘社区专职工作人员拟录用人员公示](https://www.by.gov.cn/zwgk/zdlyxxgkzl/jycyxxgkzl/zpxx/qnzpxx/content/post_11164970.html) — 广州市白云区 / 编外 / 2026-12-22
+- [黄埔区联和街道公开招聘安全生产巡查员的公告](http://www.hp.gov.cn/xwzx/tzgg/zpgg/content/post_11165786.html) — 广州市黄埔区 / 待核实 / 2026-12-22
+- [南沙区2026年横沥镇、大岗镇、南沙街道、港湾街道社区专职工作人员拟聘用人员名单公示](http://www.gzns.gov.cn/zwgk/zdlyxxgk/jycy/zpxx/content/post_11165804.html) — 广州市南沙区 / 编外 / 2026-12-22
 
 ## 失败来源
 - 中央机关及其直属机构2026年度考试录用公务员专题：HTTP Error 404: Not Found
@@ -24,7 +23,9 @@
 - 深圳市人社局公职人员招考：<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>
 - 佛山市人社局机关事业单位招录：<urlopen error [Errno 101] Network is unreachable>
 - 韶关市人社局事业单位人事：<urlopen error [Errno -5] No address associated with hostname>
+- 惠州市人社局通知公告：<urlopen error [Errno 104] Connection reset by peer>
 - 东莞市人社局公开招聘：<urlopen error [Errno -3] Temporary failure in name resolution>
+- 中山市人社局事业单位公开招聘：<urlopen error [Errno 101] Network is unreachable>
 - 阳江市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
 - 肇庆市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
 - 潮州市人社局通知公告：<urlopen error [Errno 101] Network is unreachable>
