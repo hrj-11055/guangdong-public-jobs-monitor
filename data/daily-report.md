@@ -1,13 +1,15 @@
 # 广东公考事业编每日监控报告
 
-- 核验时间：2026-12-27T13:34:23+08:00（Asia/Shanghai）
-- 自动检查：成功 41，失败 11，人工入口 3
+- 核验时间：2026-12-28T14:09:34+08:00（Asia/Shanghai）
+- 自动检查：成功 42，失败 10，人工入口 3
 - A 级来源成功率：15/16
-- 本次新增：2
+- 本次新增：4
 
 ## 新发现
-- [广州市增城区事业单位公开招聘2027年应届毕业生进入体检人员名单公告](http://www.zc.gov.cn/gk/rsgz/dwzp/content/post_11173274.html) — 广州市增城区 / 事业编 / 2026-12-27
-- [广州市增城区2026年度高校毕业生基层公共就业创业服务岗位公开招募拟聘用人员公示（第三批）](http://www.zc.gov.cn/gk/rsgz/dwzp/content/post_11173033.html) — 广州市增城区 / 待核实 / 2026-12-27
+- [水利部派驻流域管理机构（长江水利委员会）所属事业单位2027年度公开招聘工作人员公告（第二批）](https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261225_604495.html) — 全国/广东 / 事业编 / 2026-12-28
+- [水利部派驻流域管理机构（黄河水利委员会）所属事业单位2027年公开招聘工作人员公告（第一批）](https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261225_604493.html) — 全国/广东 / 事业编 / 2026-12-28
+- [中国地质调查局局属单位2027年度公开招聘工作人员公告（第一批）](https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261225_604490.html) — 全国/广东 / 待核实 / 2026-12-28
+- [海珠区新港街道2026年雇员招聘面试公告](https://www.haizhu.gov.cn/hzdt/tzgg/zpxx/content/post_11174036.html) — 广州市海珠区 / 编外 / 2026-12-28
 
 ## 失败来源
 - 中央机关及其直属机构2026年度考试录用公务员专题：HTTP Error 404: Not Found
@@ -17,7 +19,6 @@
 - 韶关市人社局事业单位人事：<urlopen error [Errno -5] No address associated with hostname>
 - 惠州市人社局通知公告：<urlopen error [Errno 104] Connection reset by peer>
 - 东莞市人社局公开招聘：<urlopen error [Errno -3] Temporary failure in name resolution>
-- 阳江市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
 - 肇庆市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
 - 潮州市人社局通知公告：<urlopen error [Errno 101] Network is unreachable>
 - 揭阳市人社局通知公告：<urlopen error [Errno 101] Network is unreachable>
