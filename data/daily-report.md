@@ -1,25 +1,27 @@
 # 广东公考事业编每日监控报告
 
-- 核验时间：2026-12-29T14:57:53+08:00（Asia/Shanghai）
-- 自动检查：成功 41，失败 11，人工入口 3
-- A 级来源成功率：15/16
-- 本次新增：5
+- 核验时间：2026-12-30T01:55:44+08:00（Asia/Shanghai）
+- 自动检查：成功 37，失败 15，人工入口 3
+- A 级来源成功率：12/16
+- 本次新增：3
 
 ## 新发现
-- [2026年海珠区社区专职工作人员公开招聘（第二批）拟录用人员公示](https://www.haizhu.gov.cn/hzdt/tzgg/zpxx/content/post_11176301.html) — 广州市海珠区 / 编外 / 2026-12-29
-- [广州市天河区人民武装部2026年面向社会公开招聘财务人员第一轮面试成绩及进入第二轮面试人员公告](http://www.thnet.gov.cn/thdt/tzgg/rsxx/rszp/content/post_11176181.html) — 广州市天河区 / 待核实 / 2026-12-29
-- [棠景街2026年招聘社区专职工作人员总成绩排名及进入体检环节名单公示](https://www.by.gov.cn/zwgk/zdlyxxgkzl/jycyxxgkzl/zpxx/qnzpxx/content/post_11176465.html) — 广州市白云区 / 编外 / 2026-12-29
-- [广州市白云区人民政府棠景街道办事处2026年就业见习岗位人员招聘面试成绩及进入体检、考察环节人员名单公告](https://www.by.gov.cn/zwgk/zdlyxxgkzl/jycyxxgkzl/zpxx/qnzpxx/content/post_11176234.html) — 广州市白云区 / 待核实 / 2026-12-29
-- [广州开发区财政局 广州市黄埔区财政局2026年公开招聘政府初级雇员拟聘人员公示](http://www.hp.gov.cn/xwzx/tzgg/zpgg/content/post_11176446.html) — 广州市黄埔区 / 编外 / 2026-12-29
+- [沙东街道综合事务中心招聘环卫人员进入面试人员名单公告](http://www.thnet.gov.cn/thdt/tzgg/rsxx/rszp/content/post_11177833.html) — 广州市天河区 / 待核实 / 2026-12-29
+- [新市街2026年社区专职工作人员公开招聘总成绩及进入体检环节名单公示](https://www.by.gov.cn/zwgk/zdlyxxgkzl/jycyxxgkzl/zpxx/qnzpxx/content/post_11178053.html) — 广州市白云区 / 编外 / 2026-12-29
+- [南岗街道关于公开招聘政府聘员笔试成绩及进入面试名单的公告](http://www.hp.gov.cn/xwzx/tzgg/zpgg/content/post_11177534.html) — 广州市黄埔区 / 待核实 / 2026-12-29
 
 ## 失败来源
 - 中央机关及其直属机构2026年度考试录用公务员专题：HTTP Error 404: Not Found
+- 广东组织工作网通知公告：<urlopen error [Errno 111] Connection refused>
+- 广东组织工作网公务员录用：<urlopen error [Errno 111] Connection refused>
+- 广东组织工作网事业单位人事管理：<urlopen error [Errno 111] Connection refused>
 - 广东人才网：<urlopen error timed out>
 - 深圳市人社局公职人员招考：<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>
 - 佛山市人社局机关事业单位招录：<urlopen error [Errno 101] Network is unreachable>
 - 韶关市人社局事业单位人事：<urlopen error [Errno -5] No address associated with hostname>
 - 惠州市人社局通知公告：<urlopen error [Errno 104] Connection reset by peer>
 - 东莞市人社局公开招聘：<urlopen error [Errno -3] Temporary failure in name resolution>
+- 中山市人社局事业单位公开招聘：<urlopen error [Errno 101] Network is unreachable>
 - 阳江市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
 - 肇庆市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
 - 潮州市人社局通知公告：<urlopen error [Errno 101] Network is unreachable>
