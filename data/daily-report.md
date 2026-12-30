@@ -1,25 +1,25 @@
 # 广东公考事业编每日监控报告
 
-- 核验时间：2026-12-30T14:07:39+08:00（Asia/Shanghai）
-- 自动检查：成功 41，失败 11，人工入口 3
-- A 级来源成功率：15/16
-- 本次新增：5
+- 核验时间：2026-12-31T01:38:41+08:00（Asia/Shanghai）
+- 自动检查：成功 37，失败 15，人工入口 3
+- A 级来源成功率：12/16
+- 本次新增：1
 
 ## 新发现
-- [人民日报社2027年度公开招聘工作人员公告](https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261229_604843.html) — 全国/广东 / 待核实 / 2026-12-30
-- [中央档案馆国家档案局所属事业单位2027年度公开招聘工作人员公告](https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261229_604844.html) — 全国/广东 / 事业编 / 2026-12-30
-- [中共中央直属机关事务管理局所属事业单位2027年度公开招聘工作人员公告](https://www.mohrss.gov.cn/SYrlzyhshbzb/fwyd/SYkaoshizhaopin/zyhgjjgsydwgkzp/zpgg/202612/t20261229_604845.html) — 全国/广东 / 事业编 / 2026-12-30
-- [广州市教育局直属事业单位广州市第六中学2027年第一次公开招聘教师公告](https://jyj.gz.gov.cn/yw/tzgg/content/post_11177341.html) — 广州市 / 事业编 / 2026-12-30
-- [江门市公安局2026年第二批辅警招聘拟聘用人员名单（第5批次）公示](http://www.jiangmen.gov.cn/bmpd/jmsrlzyhshbzj/sylm/rsks/syks/content/post_3610247.html) — 江门市 / 待核实 / 2026-12-30
+- [棠下街道综合事务中心关于公开招聘环卫工作人员的公告](http://www.thnet.gov.cn/thdt/tzgg/rsxx/rszp/content/post_11179882.html) — 广州市天河区 / 待核实 / 2026-12-30
 
 ## 失败来源
 - 中央机关及其直属机构2026年度考试录用公务员专题：HTTP Error 404: Not Found
+- 广东省人社厅事业单位招聘公告：<urlopen error [Errno -3] Temporary failure in name resolution>
+- 广东人事考试网：<urlopen error timed out>
+- 广东省公务员考试录用管理信息系统公告：<urlopen error [Errno -3] Temporary failure in name resolution>
 - 广东人才网：<urlopen error timed out>
 - 深圳市人社局公职人员招考：<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>
 - 佛山市人社局机关事业单位招录：<urlopen error [Errno 101] Network is unreachable>
 - 韶关市人社局事业单位人事：<urlopen error [Errno -5] No address associated with hostname>
-- 惠州市人社局通知公告：<urlopen error [Errno 104] Connection reset by peer>
+- 惠州市人社局通知公告：<urlopen error [Errno 101] Network is unreachable>
 - 东莞市人社局公开招聘：<urlopen error [Errno -3] Temporary failure in name resolution>
+- 中山市人社局事业单位公开招聘：<urlopen error [Errno 101] Network is unreachable>
 - 阳江市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
 - 肇庆市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
 - 潮州市人社局通知公告：<urlopen error [Errno 101] Network is unreachable>
