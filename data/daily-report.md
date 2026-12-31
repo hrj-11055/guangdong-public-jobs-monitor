@@ -1,25 +1,22 @@
 # 广东公考事业编每日监控报告
 
-- 核验时间：2026-12-31T01:38:41+08:00（Asia/Shanghai）
-- 自动检查：成功 37，失败 15，人工入口 3
-- A 级来源成功率：12/16
-- 本次新增：1
+- 核验时间：2026-12-31T14:06:32+08:00（Asia/Shanghai）
+- 自动检查：成功 41，失败 11，人工入口 3
+- A 级来源成功率：15/16
+- 本次新增：2
 
 ## 新发现
-- [棠下街道综合事务中心关于公开招聘环卫工作人员的公告](http://www.thnet.gov.cn/thdt/tzgg/rsxx/rszp/content/post_11179882.html) — 广州市天河区 / 待核实 / 2026-12-30
+- [珠吉街道综合事务中心2026年公开招聘环卫、消杀工作人员的公告](http://www.thnet.gov.cn/thdt/tzgg/rsxx/rszp/content/post_11181438.html) — 广州市天河区 / 待核实 / 2026-12-31
+- [广州开发区市政设施管理中心 广州市黄埔区市政设施管理中心2026年公开招聘初级政府雇员拟聘用名单公示](http://www.hp.gov.cn/xwzx/tzgg/zpgg/content/post_11180788.html) — 广州市黄埔区 / 编外 / 2026-12-31
 
 ## 失败来源
 - 中央机关及其直属机构2026年度考试录用公务员专题：HTTP Error 404: Not Found
-- 广东省人社厅事业单位招聘公告：<urlopen error [Errno -3] Temporary failure in name resolution>
-- 广东人事考试网：<urlopen error timed out>
-- 广东省公务员考试录用管理信息系统公告：<urlopen error [Errno -3] Temporary failure in name resolution>
 - 广东人才网：<urlopen error timed out>
 - 深圳市人社局公职人员招考：<urlopen error [SSL: BAD_ECPOINT] bad ecpoint (_ssl.c:1011)>
 - 佛山市人社局机关事业单位招录：<urlopen error [Errno 101] Network is unreachable>
 - 韶关市人社局事业单位人事：<urlopen error [Errno -5] No address associated with hostname>
-- 惠州市人社局通知公告：<urlopen error [Errno 101] Network is unreachable>
+- 惠州市人社局通知公告：<urlopen error [Errno 104] Connection reset by peer>
 - 东莞市人社局公开招聘：<urlopen error [Errno -3] Temporary failure in name resolution>
-- 中山市人社局事业单位公开招聘：<urlopen error [Errno 101] Network is unreachable>
 - 阳江市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
 - 肇庆市人社局政府信息公开平台：<urlopen error [Errno 101] Network is unreachable>
 - 潮州市人社局通知公告：<urlopen error [Errno 101] Network is unreachable>
